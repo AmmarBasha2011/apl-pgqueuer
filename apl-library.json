@@ -1,0 +1,20 @@
+{
+  "name": "pgqueuer",
+  "package": "pgqueuer",
+  "version": "1.0.0",
+  "title": "مكتبة pgqueuer — مكتبة pgqueuer للغة APL للغة APL",
+  "description": "مكتبة pgqueuer للغة APL. كلمات عربية للغة APL تلف حزمة pgqueuer.",
+  "entry": "pgqueuer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pgqueuer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pgqueuer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pgqueuer"
+}
